@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Edrees
 
-<!--
-**edrees05/edrees05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at the University of Rhode Island, specializing in Artificial Intelligence. I'm looking for a **Summer 2027 internship** in software engineering or machine learning.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[GarageLink](https://github.com/FRESHxJZ/garagelink)** · [Live app](https://garage-link-m0hmmx.flutterflow.app)  
+A car-parts marketplace for Android and web, built with a 5-person team. I owned sign-in, onboarding and profiles, and led our live A/B experiment.  
+`Flutter` `FlutterFlow` `Firebase`
+
+**[Hotel Booking Cancellation Predictor](https://github.com/edrees05/hotel-cancellation-predictor)**  
+A machine learning model that predicts hotel cancellations with 81.5% accuracy, against a 72% baseline.  
+`Python` `pandas` `scikit-learn` `SHAP`
+
+## Skills
+
+**Languages:** Python, C++, JavaScript, Dart, Prolog  
+**Tools:** Flutter, Firebase, scikit-learn, pandas, NumPy, Git
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/edrees-heidari)

@@ -1,6 +1,4 @@
-# Hi, I'm Edrees
-
-I'm a Computer Science student at the University of Rhode Island, specializing in Artificial Intelligence. I'm looking for a **Summer 2027 internship** in software engineering or machine learning.
+I'm looking for a **Summer 2027 internship** in software engineering or machine learning.
 
 ## Projects
 

@@ -1,4 +1,4 @@
-I'm looking for a **Summer 2027 internship** in software engineering or machine learning.
+Looking for a **Summer 2027 internship** in software engineering or machine learning.
 
 ## Projects
 
